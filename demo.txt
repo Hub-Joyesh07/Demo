@@ -1,0 +1,32 @@
+== DEMO TODO APP EXAMPLES ==
+
+Sample Task 1: Complete project documentation
+Priority: High
+Status: In Progress
+Due Date: 2026-03-30
+
+Sample Task 2: Review code pull requests
+Priority: Medium
+Status: Not Started
+Due Date: 2026-04-02
+
+Sample Task 3: Update dependencies
+Priority: Low
+Status: Completed
+Due Date: 2026-03-25
+
+Sample Task 4: Schedule team meeting
+Priority: High
+Status: Not Started
+Due Date: 2026-03-28
+
+Sample Task 5: Fix bug in authentication module
+Priority: High
+Status: In Progress
+Due Date: 2026-03-29
+
+== DEMO FEATURES ==
+- Priority levels: High, Medium, Low
+- Status options: Not Started, In Progress, Completed
+- Task descriptions with due dates
+- Easy tracking and organization
