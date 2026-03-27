@@ -1,0 +1,15 @@
+ #My Todo List
+
+## Today
+- [ ] Review project requirements
+- [ ] Write documentation
+- [ ] Test new feature
+
+## This Week
+- [ ] Team meeting on Friday
+- [ ] Code review
+- [ ] Update dependencies
+
+## Backlog
+- [ ] Refactor authentication module
+- [ ] Optimize database queries
